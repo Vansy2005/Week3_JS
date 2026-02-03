@@ -1,0 +1,9 @@
+.primary:hover{
+    background-color: blue;
+}
+.danger:hover{
+    background-color: red;
+}
+.success:hover{
+    background-color: green;
+}
